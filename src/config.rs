@@ -113,8 +113,8 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["dlnas.tgot.eu.org"];
-pub const RS_PUB_KEY: &str = "A7SAJeMPhcr+FzQJthAva9McBed9erXnt+Dv8pbzoCQ=";
+pub const RENDEZVOUS_SERVERS: &[&str] = &["103.236.99.185"];
+pub const RS_PUB_KEY: &str = "BCvVXG1OxvXMcT7ANY4C10reP6ri8U7vdfguz3bQXuw=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
